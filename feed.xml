@@ -1,0 +1,1549 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Paul Graham Essays Audio Archive</title>
+    <link>https://paulgraham.com/articles.html</link>
+    <atom:link href="https://rustyarmor.github.io/paulgraham/feed.xml" rel="self" type="application/rss+xml" />
+    <language>en-us</language>
+    <description>Audio versions of Paul Graham essays with links to the original posts.</description>
+    <itunes:author>Paul Graham</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+
+    <item>
+      <title>How to Think for Yourself</title>
+      <link>https://paulgraham.com/think.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Think%20for%20Yourself.mp3" length="6549453" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Think%20for%20Yourself.mp3</guid>
+      <pubDate>Fri, 27 Nov 2020 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Early Work</title>
+      <link>https://paulgraham.com/early.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Early%20Work.mp3" length="4451661" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Early%20Work.mp3</guid>
+      <pubDate>Thu, 15 Oct 2020 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Modeling a Wealth Tax</title>
+      <link>https://paulgraham.com/wtax.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Modeling%20a%20Wealth%20Tax.mp3" length="905661" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Modeling%20a%20Wealth%20Tax.mp3</guid>
+      <pubDate>Sat, 15 Aug 2020 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Four Quadrants of Conformism</title>
+      <link>https://paulgraham.com/conformism.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Four%20Quadrants%20of%20Conformism.mp3" length="3837933" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Four%20Quadrants%20of%20Conformism.mp3</guid>
+      <pubDate>Wed, 15 Jul 2020 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Orthodox Privilege</title>
+      <link>https://paulgraham.com/orth.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Orthodox%20Privilege.mp3" length="1364733" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Orthodox%20Privilege.mp3</guid>
+      <pubDate>Wed, 15 Jul 2020 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Coronavirus and Credibility</title>
+      <link>https://paulgraham.com/cred.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Coronavirus%20and%20Credibility.mp3" length="487053" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Coronavirus%20and%20Credibility.mp3</guid>
+      <pubDate>Wed, 15 Apr 2020 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How to Write Usefully</title>
+      <link>https://paulgraham.com/useful.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Write%20Usefully.mp3" length="5200029" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Write%20Usefully.mp3</guid>
+      <pubDate>Sat, 15 Feb 2020 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Haters</title>
+      <link>https://paulgraham.com/fh.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Haters.mp3" length="2519469" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Haters.mp3</guid>
+      <pubDate>Wed, 15 Jan 2020 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Being a Noob</title>
+      <link>https://paulgraham.com/noob.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Being%20a%20Noob.mp3" length="723789" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Being%20a%20Noob.mp3</guid>
+      <pubDate>Wed, 15 Jan 2020 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Two Kinds of Moderate</title>
+      <link>https://paulgraham.com/mod.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Two%20Kinds%20of%20Moderate.mp3" length="1296909" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Two%20Kinds%20of%20Moderate.mp3</guid>
+      <pubDate>Sun, 15 Dec 2019 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Lesson to Unlearn</title>
+      <link>https://paulgraham.com/lesson.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Lesson%20to%20Unlearn.mp3" length="7083405" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Lesson%20to%20Unlearn.mp3</guid>
+      <pubDate>Sun, 15 Dec 2019 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Having Kids</title>
+      <link>https://paulgraham.com/kids.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Having%20Kids.mp3" length="2671677" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Having%20Kids.mp3</guid>
+      <pubDate>Sun, 15 Dec 2019 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Fashionable Problems</title>
+      <link>https://paulgraham.com/fp.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Fashionable%20Problems.mp3" length="376893" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Fashionable%20Problems.mp3</guid>
+      <pubDate>Sun, 15 Dec 2019 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Bus Ticket Theory of Genius</title>
+      <link>https://paulgraham.com/genius.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Bus%20Ticket%20Theory%20of%20Genius.mp3" length="4797549" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Bus%20Ticket%20Theory%20of%20Genius.mp3</guid>
+      <pubDate>Fri, 15 Nov 2019 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Novelty and Heresy</title>
+      <link>https://paulgraham.com/nov.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Novelty%20and%20Heresy.mp3" length="524781" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Novelty%20and%20Heresy.mp3</guid>
+      <pubDate>Fri, 15 Nov 2019 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>General and Surprising</title>
+      <link>https://paulgraham.com/sun.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/General%20and%20Surprising.mp3" length="844461" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/General%20and%20Surprising.mp3</guid>
+      <pubDate>Fri, 15 Sep 2017 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Risk of Discovery</title>
+      <link>https://paulgraham.com/disc.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Risk%20of%20Discovery.mp3" length="438237" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Risk%20of%20Discovery.mp3</guid>
+      <pubDate>Sun, 15 Jan 2017 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Charisma / Power</title>
+      <link>https://paulgraham.com/pow.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Charisma%20_%20Power.mp3" length="223965" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Charisma%20_%20Power.mp3</guid>
+      <pubDate>Sun, 15 Jan 2017 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>This Year We Can End the Death Penalty in California</title>
+      <link>https://paulgraham.com/prop62.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/This%20Year%20We%20Can%20End%20the%20Death%20Penalty%20in%20California.mp3" length="398061" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/This%20Year%20We%20Can%20End%20the%20Death%20Penalty%20in%20California.mp3</guid>
+      <pubDate>Tue, 15 Nov 2016 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Programming Bottom-Up</title>
+      <link>https://paulgraham.com/progbot.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Programming%20Bottom-Up.mp3" length="1743021" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Programming%20Bottom-Up.mp3</guid>
+      <pubDate>Tue, 15 Nov 2016 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Lisp for Web-Based Applications</title>
+      <link>https://paulgraham.com/lwba.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Lisp%20for%20Web-Based%20Applications.mp3" length="115389" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Lisp%20for%20Web-Based%20Applications.mp3</guid>
+      <pubDate>Tue, 15 Nov 2016 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How to Make Pittsburgh a Startup Hub</title>
+      <link>https://paulgraham.com/pgh.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Make%20Pittsburgh%20a%20Startup%20Hub.mp3" length="4796973" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Make%20Pittsburgh%20a%20Startup%20Hub.mp3</guid>
+      <pubDate>Fri, 15 Apr 2016 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Refragmentation</title>
+      <link>https://paulgraham.com/re.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Refragmentation.mp3" length="14197869" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Refragmentation.mp3</guid>
+      <pubDate>Fri, 15 Jan 2016 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Life is Short</title>
+      <link>https://paulgraham.com/vb.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Life%20is%20Short.mp3" length="2947437" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Life%20is%20Short.mp3</guid>
+      <pubDate>Fri, 15 Jan 2016 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Economic Inequality</title>
+      <link>https://paulgraham.com/ineq.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Economic%20Inequality.mp3" length="6385725" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Economic%20Inequality.mp3</guid>
+      <pubDate>Fri, 15 Jan 2016 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Jessica Livingston</title>
+      <link>https://paulgraham.com/jessica.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Jessica%20Livingston.mp3" length="3639357" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Jessica%20Livingston.mp3</guid>
+      <pubDate>Sun, 15 Nov 2015 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Write Like You Talk</title>
+      <link>https://paulgraham.com/talk.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Write%20Like%20You%20Talk.mp3" length="1298493" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Write%20Like%20You%20Talk.mp3</guid>
+      <pubDate>Thu, 15 Oct 2015 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Default Alive or Default Dead?</title>
+      <link>https://paulgraham.com/aord.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Default%20Alive%20or%20Default%20Dead_.mp3" length="2735613" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Default%20Alive%20or%20Default%20Dead_.mp3</guid>
+      <pubDate>Thu, 15 Oct 2015 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>A Way to Detect Bias</title>
+      <link>https://paulgraham.com/bias.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/A%20Way%20to%20Detect%20Bias.mp3" length="1101213" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/A%20Way%20to%20Detect%20Bias.mp3</guid>
+      <pubDate>Thu, 15 Oct 2015 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Why It's Safe for Founders to Be Nice</title>
+      <link>https://paulgraham.com/safe.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Why%20It_s%20Safe%20for%20Founders%20to%20Be%20Nice.mp3" length="1481373" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Why%20It_s%20Safe%20for%20Founders%20to%20Be%20Nice.mp3</guid>
+      <pubDate>Sat, 15 Aug 2015 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Change Your Name</title>
+      <link>https://paulgraham.com/name.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Change%20Your%20Name.mp3" length="1383741" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Change%20Your%20Name.mp3</guid>
+      <pubDate>Sat, 15 Aug 2015 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>What Microsoft Is this the Altair Basic of?</title>
+      <link>https://paulgraham.com/altair.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/What%20Microsoft%20Is%20this%20the%20Altair%20Basic%20of_.mp3" length="704925" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/What%20Microsoft%20Is%20this%20the%20Altair%20Basic%20of_.mp3</guid>
+      <pubDate>Sun, 15 Feb 2015 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>What Doesn't Seem Like Work?</title>
+      <link>https://paulgraham.com/work.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/What%20Doesn_t%20Seem%20Like%20Work_.mp3" length="862749" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/What%20Doesn_t%20Seem%20Like%20Work_.mp3</guid>
+      <pubDate>Thu, 15 Jan 2015 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Ronco Principle</title>
+      <link>https://paulgraham.com/ronco.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Ronco%20Principle.mp3" length="1192365" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Ronco%20Principle.mp3</guid>
+      <pubDate>Thu, 15 Jan 2015 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Don't Talk to Corp Dev</title>
+      <link>https://paulgraham.com/corpdev.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Don_t%20Talk%20to%20Corp%20Dev.mp3" length="2239245" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Don_t%20Talk%20to%20Corp%20Dev.mp3</guid>
+      <pubDate>Thu, 15 Jan 2015 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Fatal Pinch</title>
+      <link>https://paulgraham.com/pinch.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Fatal%20Pinch.mp3" length="2809773" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Fatal%20Pinch.mp3</guid>
+      <pubDate>Mon, 15 Dec 2014 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Let the Other 95 Percent of Great Programmers In</title>
+      <link>https://paulgraham.com/95.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Let%20the%20Other%2095%20Percent%20of%20Great%20Programmers%20In.mp3" length="1760445" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Let%20the%20Other%2095%20Percent%20of%20Great%20Programmers%20In.mp3</guid>
+      <pubDate>Mon, 15 Dec 2014 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How to Be an Expert in a Changing World</title>
+      <link>https://paulgraham.com/ecw.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Be%20an%20Expert%20in%20a%20Changing%20World.mp3" length="2033901" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Be%20an%20Expert%20in%20a%20Changing%20World.mp3</guid>
+      <pubDate>Mon, 15 Dec 2014 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How You Know</title>
+      <link>https://paulgraham.com/know.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20You%20Know.mp3" length="1151901" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20You%20Know.mp3</guid>
+      <pubDate>Mon, 15 Dec 2014 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Mean People Fail</title>
+      <link>https://paulgraham.com/mean.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Mean%20People%20Fail.mp3" length="2165373" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Mean%20People%20Fail.mp3</guid>
+      <pubDate>Sat, 15 Nov 2014 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Before the Startup</title>
+      <link>https://paulgraham.com/before.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Before%20the%20Startup.mp3" length="7974477" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Before%20the%20Startup.mp3</guid>
+      <pubDate>Wed, 15 Oct 2014 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How to Raise Money</title>
+      <link>https://paulgraham.com/fr.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Raise%20Money.mp3" length="19117917" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Raise%20Money.mp3</guid>
+      <pubDate>Sun, 15 Sep 2013 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Investor Herd Dynamics</title>
+      <link>https://paulgraham.com/herd.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Investor%20Herd%20Dynamics.mp3" length="2051901" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Investor%20Herd%20Dynamics.mp3</guid>
+      <pubDate>Thu, 15 Aug 2013 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How to Convince Investors</title>
+      <link>https://paulgraham.com/convince.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Convince%20Investors.mp3" length="6595677" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Convince%20Investors.mp3</guid>
+      <pubDate>Thu, 15 Aug 2013 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Do Things that Don't Scale</title>
+      <link>https://paulgraham.com/ds.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Do%20Things%20that%20Don_t%20Scale.mp3" length="7894845" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Do%20Things%20that%20Don_t%20Scale.mp3</guid>
+      <pubDate>Mon, 15 Jul 2013 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Startup Investing Trends</title>
+      <link>https://paulgraham.com/invtrend.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Startup%20Investing%20Trends.mp3" length="5361309" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Startup%20Investing%20Trends.mp3</guid>
+      <pubDate>Sat, 15 Jun 2013 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How to Get Startup Ideas</title>
+      <link>https://paulgraham.com/startupideas.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Get%20Startup%20Ideas.mp3" length="12827853" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Get%20Startup%20Ideas.mp3</guid>
+      <pubDate>Thu, 15 Nov 2012 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Hardware Renaissance</title>
+      <link>https://paulgraham.com/hw.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Hardware%20Renaissance.mp3" length="847197" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Hardware%20Renaissance.mp3</guid>
+      <pubDate>Mon, 15 Oct 2012 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Startup = Growth</title>
+      <link>https://paulgraham.com/growth.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Startup%20%3D%20Growth.mp3" length="9939357" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Startup%20%3D%20Growth.mp3</guid>
+      <pubDate>Sat, 15 Sep 2012 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Black Swan Farming</title>
+      <link>https://paulgraham.com/swan.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Black%20Swan%20Farming.mp3" length="3854637" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Black%20Swan%20Farming.mp3</guid>
+      <pubDate>Sat, 15 Sep 2012 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Top of My Todo List</title>
+      <link>https://paulgraham.com/todo.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Top%20of%20My%20Todo%20List.mp3" length="453789" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Top%20of%20My%20Todo%20List.mp3</guid>
+      <pubDate>Sun, 15 Apr 2012 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Writing and Speaking</title>
+      <link>https://paulgraham.com/speak.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Writing%20and%20Speaking.mp3" length="2015901" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Writing%20and%20Speaking.mp3</guid>
+      <pubDate>Thu, 15 Mar 2012 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How Y Combinator Started</title>
+      <link>https://paulgraham.com/ycstart.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20Y%20Combinator%20Started.mp3" length="2407725" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20Y%20Combinator%20Started.mp3</guid>
+      <pubDate>Thu, 15 Mar 2012 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Frighteningly Ambitious Startup Ideas</title>
+      <link>https://paulgraham.com/ambitious.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Frighteningly%20Ambitious%20Startup%20Ideas.mp3" length="6816573" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Frighteningly%20Ambitious%20Startup%20Ideas.mp3</guid>
+      <pubDate>Thu, 15 Mar 2012 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Defining Property</title>
+      <link>https://paulgraham.com/property.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Defining%20Property.mp3" length="1781037" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Defining%20Property.mp3</guid>
+      <pubDate>Thu, 15 Mar 2012 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Snapshot: Viaweb, June 1998</title>
+      <link>https://paulgraham.com/vw.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Snapshot_%20Viaweb%2C%20June%201998.mp3" length="1682541" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Snapshot_%20Viaweb%2C%20June%201998.mp3</guid>
+      <pubDate>Sun, 15 Jan 2012 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Schlep Blindness</title>
+      <link>https://paulgraham.com/schlep.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Schlep%20Blindness.mp3" length="1589805" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Schlep%20Blindness.mp3</guid>
+      <pubDate>Sun, 15 Jan 2012 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>A Word to the Resourceful</title>
+      <link>https://paulgraham.com/word.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/A%20Word%20to%20the%20Resourceful.mp3" length="1395549" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/A%20Word%20to%20the%20Resourceful.mp3</guid>
+      <pubDate>Sun, 15 Jan 2012 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Why Startup Hubs Work</title>
+      <link>https://paulgraham.com/hubs.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Why%20Startup%20Hubs%20Work.mp3" length="3255885" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Why%20Startup%20Hubs%20Work.mp3</guid>
+      <pubDate>Sat, 15 Oct 2011 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Patent Pledge</title>
+      <link>https://paulgraham.com/patentpledge.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Patent%20Pledge.mp3" length="1282653" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Patent%20Pledge.mp3</guid>
+      <pubDate>Mon, 15 Aug 2011 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Subject: Airbnb</title>
+      <link>https://paulgraham.com/airbnb.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Subject_%20Airbnb.mp3" length="3032541" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Subject_%20Airbnb.mp3</guid>
+      <pubDate>Tue, 15 Mar 2011 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Tablets</title>
+      <link>https://paulgraham.com/tablets.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Tablets.mp3" length="995805" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Tablets.mp3</guid>
+      <pubDate>Wed, 15 Dec 2010 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Founder Control</title>
+      <link>https://paulgraham.com/control.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Founder%20Control.mp3" length="1402749" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Founder%20Control.mp3</guid>
+      <pubDate>Wed, 15 Dec 2010 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Where to See Silicon Valley</title>
+      <link>https://paulgraham.com/seesv.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Where%20to%20See%20Silicon%20Valley.mp3" length="2112381" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Where%20to%20See%20Silicon%20Valley.mp3</guid>
+      <pubDate>Fri, 15 Oct 2010 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>What We Look for in Founders</title>
+      <link>https://paulgraham.com/founders.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/What%20We%20Look%20for%20in%20Founders.mp3" length="1497789" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/What%20We%20Look%20for%20in%20Founders.mp3</guid>
+      <pubDate>Fri, 15 Oct 2010 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The New Funding Landscape</title>
+      <link>https://paulgraham.com/superangels.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20New%20Funding%20Landscape.mp3" length="6541389" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20New%20Funding%20Landscape.mp3</guid>
+      <pubDate>Fri, 15 Oct 2010 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>High Resolution Fundraising</title>
+      <link>https://paulgraham.com/hiresfund.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/High%20Resolution%20Fundraising.mp3" length="1345293" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/High%20Resolution%20Fundraising.mp3</guid>
+      <pubDate>Wed, 15 Sep 2010 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>What Happened to Yahoo</title>
+      <link>https://paulgraham.com/yahoo.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/What%20Happened%20to%20Yahoo.mp3" length="3853629" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/What%20Happened%20to%20Yahoo.mp3</guid>
+      <pubDate>Sun, 15 Aug 2010 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Future of Startup Funding</title>
+      <link>https://paulgraham.com/future.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Future%20of%20Startup%20Funding.mp3" length="7213725" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Future%20of%20Startup%20Funding.mp3</guid>
+      <pubDate>Sun, 15 Aug 2010 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Top Idea in Your Mind</title>
+      <link>https://paulgraham.com/top.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Top%20Idea%20in%20Your%20Mind.mp3" length="2093085" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Top%20Idea%20in%20Your%20Mind.mp3</guid>
+      <pubDate>Thu, 15 Jul 2010 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Acceleration of Addictiveness</title>
+      <link>https://paulgraham.com/addiction.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Acceleration%20of%20Addictiveness.mp3" length="2404125" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Acceleration%20of%20Addictiveness.mp3</guid>
+      <pubDate>Thu, 15 Jul 2010 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How to Lose Time and Money</title>
+      <link>https://paulgraham.com/selfindulgence.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Lose%20Time%20and%20Money.mp3" length="1205037" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Lose%20Time%20and%20Money.mp3</guid>
+      <pubDate>Thu, 15 Jul 2010 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Organic Startup Ideas</title>
+      <link>https://paulgraham.com/organic.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Organic%20Startup%20Ideas.mp3" length="1830285" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Organic%20Startup%20Ideas.mp3</guid>
+      <pubDate>Thu, 15 Apr 2010 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Apple's Mistake</title>
+      <link>https://paulgraham.com/apple.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Apple_s%20Mistake.mp3" length="4048893" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Apple_s%20Mistake.mp3</guid>
+      <pubDate>Sun, 15 Nov 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>What Startups Are Really Like</title>
+      <link>https://paulgraham.com/really.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/What%20Startups%20Are%20Really%20Like.mp3" length="9279693" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/What%20Startups%20Are%20Really%20Like.mp3</guid>
+      <pubDate>Thu, 15 Oct 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The List of N Things</title>
+      <link>https://paulgraham.com/nthings.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20List%20of%20N%20Things.mp3" length="2491245" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20List%20of%20N%20Things.mp3</guid>
+      <pubDate>Tue, 15 Sep 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Anatomy of Determination</title>
+      <link>https://paulgraham.com/determination.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Anatomy%20of%20Determination.mp3" length="2919933" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Anatomy%20of%20Determination.mp3</guid>
+      <pubDate>Tue, 15 Sep 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Post-Medium Publishing</title>
+      <link>https://paulgraham.com/publishing.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Post-Medium%20Publishing.mp3" length="3349341" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Post-Medium%20Publishing.mp3</guid>
+      <pubDate>Tue, 15 Sep 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Persuade xor Discover</title>
+      <link>https://paulgraham.com/discover.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Persuade%20xor%20Discover.mp3" length="2349693" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Persuade%20xor%20Discover.mp3</guid>
+      <pubDate>Tue, 15 Sep 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>What Kate Saw in Silicon Valley</title>
+      <link>https://paulgraham.com/kate.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/What%20Kate%20Saw%20in%20Silicon%20Valley.mp3" length="1588797" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/What%20Kate%20Saw%20in%20Silicon%20Valley.mp3</guid>
+      <pubDate>Sat, 15 Aug 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Trouble with the Segway</title>
+      <link>https://paulgraham.com/segway.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Trouble%20with%20the%20Segway.mp3" length="697005" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Trouble%20with%20the%20Segway.mp3</guid>
+      <pubDate>Wed, 15 Jul 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Ramen Profitable</title>
+      <link>https://paulgraham.com/ramenprofitable.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Ramen%20Profitable.mp3" length="3395709" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Ramen%20Profitable.mp3</guid>
+      <pubDate>Wed, 15 Jul 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Why Twitter is a Big Deal</title>
+      <link>https://paulgraham.com/twitter.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Why%20Twitter%20is%20a%20Big%20Deal.mp3" length="313389" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Why%20Twitter%20is%20a%20Big%20Deal.mp3</guid>
+      <pubDate>Wed, 15 Apr 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Founder Visa</title>
+      <link>https://paulgraham.com/foundervisa.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Founder%20Visa.mp3" length="780813" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Founder%20Visa.mp3</guid>
+      <pubDate>Wed, 15 Apr 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Maker's Schedule, Manager's Schedule</title>
+      <link>https://paulgraham.com/makersschedule.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Maker_s%20Schedule%2C%20Manager_s%20Schedule.mp3" length="2106765" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Maker_s%20Schedule%2C%20Manager_s%20Schedule.mp3</guid>
+      <pubDate>Wed, 15 Apr 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Five Founders</title>
+      <link>https://paulgraham.com/5founders.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Five%20Founders.mp3" length="1428093" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Five%20Founders.mp3</guid>
+      <pubDate>Wed, 15 Apr 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>A Local Revolution?</title>
+      <link>https://paulgraham.com/revolution.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/A%20Local%20Revolution_.mp3" length="2527101" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/A%20Local%20Revolution_.mp3</guid>
+      <pubDate>Wed, 15 Apr 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Why TV Lost</title>
+      <link>https://paulgraham.com/convergence.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Why%20TV%20Lost.mp3" length="2855421" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Why%20TV%20Lost.mp3</guid>
+      <pubDate>Sun, 15 Mar 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Relentlessly Resourceful</title>
+      <link>https://paulgraham.com/relres.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Relentlessly%20Resourceful.mp3" length="1854909" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Relentlessly%20Resourceful.mp3</guid>
+      <pubDate>Sun, 15 Mar 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How to Be an Angel Investor</title>
+      <link>https://paulgraham.com/angelinvesting.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Be%20an%20Angel%20Investor.mp3" length="7280541" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Be%20an%20Angel%20Investor.mp3</guid>
+      <pubDate>Sun, 15 Mar 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>What I've Learned from Hacker News</title>
+      <link>https://paulgraham.com/hackernews.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/What%20I_ve%20Learned%20from%20Hacker%20News.mp3" length="5319117" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/What%20I_ve%20Learned%20from%20Hacker%20News.mp3</guid>
+      <pubDate>Sun, 15 Feb 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Startups in 13 Sentences</title>
+      <link>https://paulgraham.com/13sentences.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Startups%20in%2013%20Sentences.mp3" length="2068461" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Startups%20in%2013%20Sentences.mp3</guid>
+      <pubDate>Sun, 15 Feb 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Keep Your Identity Small</title>
+      <link>https://paulgraham.com/identity.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Keep%20Your%20Identity%20Small.mp3" length="1706157" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Keep%20Your%20Identity%20Small.mp3</guid>
+      <pubDate>Sun, 15 Feb 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Can You Buy a Silicon Valley?  Maybe.</title>
+      <link>https://paulgraham.com/maybe.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Can%20You%20Buy%20a%20Silicon%20Valley_%20Maybe.mp3" length="3430125" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Can%20You%20Buy%20a%20Silicon%20Valley_%20Maybe.mp3</guid>
+      <pubDate>Sun, 15 Feb 2009 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The High-Res Society</title>
+      <link>https://paulgraham.com/highres.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20High-Res%20Society.mp3" length="2880333" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20High-Res%20Society.mp3</guid>
+      <pubDate>Mon, 15 Dec 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Could VC be a Casualty of the Recession?</title>
+      <link>https://paulgraham.com/divergence.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Could%20VC%20be%20a%20Casualty%20of%20the%20Recession_.mp3" length="2537325" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Could%20VC%20be%20a%20Casualty%20of%20the%20Recession_.mp3</guid>
+      <pubDate>Mon, 15 Dec 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>After Credentials</title>
+      <link>https://paulgraham.com/credentials.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/After%20Credentials.mp3" length="4500621" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/After%20Credentials.mp3</guid>
+      <pubDate>Mon, 15 Dec 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Other Half of "Artists Ship"</title>
+      <link>https://paulgraham.com/artistsship.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Other%20Half%20of%20Artists%20Ship.mp3" length="2414781" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Other%20Half%20of%20Artists%20Ship.mp3</guid>
+      <pubDate>Sat, 15 Nov 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Why to Start a Startup in a Bad Economy</title>
+      <link>https://paulgraham.com/badeconomy.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Why%20to%20Start%20a%20Startup%20in%20a%20Bad%20Economy.mp3" length="1988253" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Why%20to%20Start%20a%20Startup%20in%20a%20Bad%20Economy.mp3</guid>
+      <pubDate>Wed, 15 Oct 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>A Fundraising Survival Guide</title>
+      <link>https://paulgraham.com/fundraising.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/A%20Fundraising%20Survival%20Guide.mp3" length="8952381" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/A%20Fundraising%20Survival%20Guide.mp3</guid>
+      <pubDate>Fri, 15 Aug 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Pooled-Risk Company Management Company</title>
+      <link>https://paulgraham.com/prcmc.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Pooled-Risk%20Company%20Management%20Company.mp3" length="2293965" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Pooled-Risk%20Company%20Management%20Company.mp3</guid>
+      <pubDate>Tue, 15 Jul 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Lies We Tell Kids</title>
+      <link>https://paulgraham.com/lies.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Lies%20We%20Tell%20Kids.mp3" length="9274509" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Lies%20We%20Tell%20Kids.mp3</guid>
+      <pubDate>Thu, 15 May 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Disconnecting Distraction</title>
+      <link>https://paulgraham.com/distraction.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Disconnecting%20Distraction.mp3" length="2120877" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Disconnecting%20Distraction.mp3</guid>
+      <pubDate>Thu, 15 May 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Cities and Ambition</title>
+      <link>https://paulgraham.com/cities.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Cities%20and%20Ambition.mp3" length="6472413" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Cities%20and%20Ambition.mp3</guid>
+      <pubDate>Thu, 15 May 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Why There Aren't More Googles</title>
+      <link>https://paulgraham.com/googles.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Why%20There%20Aren_t%20More%20Googles.mp3" length="2544237" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Why%20There%20Aren_t%20More%20Googles.mp3</guid>
+      <pubDate>Tue, 15 Apr 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Some Heroes</title>
+      <link>https://paulgraham.com/heroes.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Some%20Heroes.mp3" length="4914045" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Some%20Heroes.mp3</guid>
+      <pubDate>Tue, 15 Apr 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Be Good</title>
+      <link>https://paulgraham.com/good.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Be%20Good.mp3" length="5329197" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Be%20Good.mp3</guid>
+      <pubDate>Tue, 15 Apr 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>You Weren't Meant to Have a Boss</title>
+      <link>https://paulgraham.com/boss.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/You%20Weren_t%20Meant%20to%20Have%20a%20Boss.mp3" length="4574349" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/You%20Weren_t%20Meant%20to%20Have%20a%20Boss.mp3</guid>
+      <pubDate>Sat, 15 Mar 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How to Disagree</title>
+      <link>https://paulgraham.com/disagree.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Disagree.mp3" length="3066525" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Disagree.mp3</guid>
+      <pubDate>Sat, 15 Mar 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>A New Venture Animal</title>
+      <link>https://paulgraham.com/ycombinator.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/A%20New%20Venture%20Animal.mp3" length="3605085" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/A%20New%20Venture%20Animal.mp3</guid>
+      <pubDate>Sat, 15 Mar 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Trolls</title>
+      <link>https://paulgraham.com/trolls.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Trolls.mp3" length="1645101" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Trolls.mp3</guid>
+      <pubDate>Fri, 15 Feb 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Six Principles for Making New Things</title>
+      <link>https://paulgraham.com/newthings.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Six%20Principles%20for%20Making%20New%20Things.mp3" length="2184957" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Six%20Principles%20for%20Making%20New%20Things.mp3</guid>
+      <pubDate>Fri, 15 Feb 2008 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Why to Move to a Startup Hub</title>
+      <link>https://paulgraham.com/startuphubs.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Why%20to%20Move%20to%20a%20Startup%20Hub.mp3" length="2637405" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Why%20to%20Move%20to%20a%20Startup%20Hub.mp3</guid>
+      <pubDate>Mon, 15 Oct 2007 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Future of Web Startups</title>
+      <link>https://paulgraham.com/webstartups.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Future%20of%20Web%20Startups.mp3" length="6191181" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Future%20of%20Web%20Startups.mp3</guid>
+      <pubDate>Mon, 15 Oct 2007 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>News from the Front</title>
+      <link>https://paulgraham.com/colleges.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/News%20from%20the%20Front.mp3" length="3948957" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/News%20from%20the%20Front.mp3</guid>
+      <pubDate>Sat, 15 Sep 2007 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How to Do Philosophy</title>
+      <link>https://paulgraham.com/philosophy.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Do%20Philosophy.mp3" length="9081837" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Do%20Philosophy.mp3</guid>
+      <pubDate>Sat, 15 Sep 2007 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How Not to Die</title>
+      <link>https://paulgraham.com/die.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20Not%20to%20Die.mp3" length="3423213" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20Not%20to%20Die.mp3</guid>
+      <pubDate>Wed, 15 Aug 2007 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Holding a Program in One's Head</title>
+      <link>https://paulgraham.com/head.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Holding%20a%20Program%20in%20One_s%20Head.mp3" length="3319533" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Holding%20a%20Program%20in%20One_s%20Head.mp3</guid>
+      <pubDate>Wed, 15 Aug 2007 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Equity Equation</title>
+      <link>https://paulgraham.com/equity.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Equity%20Equation.mp3" length="2170989" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Equity%20Equation.mp3</guid>
+      <pubDate>Sun, 15 Jul 2007 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Stuff</title>
+      <link>https://paulgraham.com/stuff.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Stuff.mp3" length="2309229" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Stuff.mp3</guid>
+      <pubDate>Sun, 15 Jul 2007 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>An Alternative Theory of Unions</title>
+      <link>https://paulgraham.com/unions.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/An%20Alternative%20Theory%20of%20Unions.mp3" length="963117" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/An%20Alternative%20Theory%20of%20Unions.mp3</guid>
+      <pubDate>Tue, 15 May 2007 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Two Kinds of Judgement</title>
+      <link>https://paulgraham.com/judgement.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Two%20Kinds%20of%20Judgement.mp3" length="1388061" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Two%20Kinds%20of%20Judgement.mp3</guid>
+      <pubDate>Sun, 15 Apr 2007 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Hacker's Guide to Investors</title>
+      <link>https://paulgraham.com/guidetoinvestors.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Hacker_s%20Guide%20to%20Investors.mp3" length="11430909" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Hacker_s%20Guide%20to%20Investors.mp3</guid>
+      <pubDate>Sun, 15 Apr 2007 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Microsoft is Dead</title>
+      <link>https://paulgraham.com/microsoft.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Microsoft%20is%20Dead.mp3" length="2475837" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Microsoft%20is%20Dead.mp3</guid>
+      <pubDate>Sun, 15 Apr 2007 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Why to Not Not Start a Startup</title>
+      <link>https://paulgraham.com/notnot.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Why%20to%20Not%20Not%20Start%20a%20Startup.mp3" length="11054637" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Why%20to%20Not%20Not%20Start%20a%20Startup.mp3</guid>
+      <pubDate>Thu, 15 Mar 2007 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Is It Worth Being Wise?</title>
+      <link>https://paulgraham.com/wisdom.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Is%20It%20Worth%20Being%20Wise_.mp3" length="6993117" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Is%20It%20Worth%20Being%20Wise_.mp3</guid>
+      <pubDate>Thu, 15 Feb 2007 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Learning from Founders</title>
+      <link>https://paulgraham.com/foundersatwork.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Learning%20from%20Founders.mp3" length="1546029" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Learning%20from%20Founders.mp3</guid>
+      <pubDate>Mon, 15 Jan 2007 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How Art Can Be Good</title>
+      <link>https://paulgraham.com/goodart.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20Art%20Can%20Be%20Good.mp3" length="6324381" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20Art%20Can%20Be%20Good.mp3</guid>
+      <pubDate>Fri, 15 Dec 2006 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The 18 Mistakes That Kill Startups</title>
+      <link>https://paulgraham.com/startupmistakes.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%2018%20Mistakes%20That%20Kill%20Startups.mp3" length="10369341" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%2018%20Mistakes%20That%20Kill%20Startups.mp3</guid>
+      <pubDate>Sun, 15 Oct 2006 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>A Student's Guide to Startups</title>
+      <link>https://paulgraham.com/mit.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/A%20Student_s%20Guide%20to%20Startups.mp3" length="11313117" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/A%20Student_s%20Guide%20to%20Startups.mp3</guid>
+      <pubDate>Sun, 15 Oct 2006 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How to Present to Investors</title>
+      <link>https://paulgraham.com/investors.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Present%20to%20Investors.mp3" length="5192541" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Present%20to%20Investors.mp3</guid>
+      <pubDate>Tue, 15 Aug 2006 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Island Test</title>
+      <link>https://paulgraham.com/island.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Island%20Test.mp3" length="1352637" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Island%20Test.mp3</guid>
+      <pubDate>Sat, 15 Jul 2006 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Copy What You Like</title>
+      <link>https://paulgraham.com/copy.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Copy%20What%20You%20Like.mp3" length="1747197" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Copy%20What%20You%20Like.mp3</guid>
+      <pubDate>Sat, 15 Jul 2006 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Power of the Marginal</title>
+      <link>https://paulgraham.com/marginal.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Power%20of%20the%20Marginal.mp3" length="11034765" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Power%20of%20the%20Marginal.mp3</guid>
+      <pubDate>Thu, 15 Jun 2006 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Why Startups Condense in America</title>
+      <link>https://paulgraham.com/america.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Why%20Startups%20Condense%20in%20America.mp3" length="9085437" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Why%20Startups%20Condense%20in%20America.mp3</guid>
+      <pubDate>Mon, 15 May 2006 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How to Be Silicon Valley</title>
+      <link>https://paulgraham.com/siliconvalley.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Be%20Silicon%20Valley.mp3" length="6976413" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Be%20Silicon%20Valley.mp3</guid>
+      <pubDate>Mon, 15 May 2006 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Hardest Lessons for Startups to Learn</title>
+      <link>https://paulgraham.com/startuplessons.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Hardest%20Lessons%20for%20Startups%20to%20Learn.mp3" length="8675469" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Hardest%20Lessons%20for%20Startups%20to%20Learn.mp3</guid>
+      <pubDate>Sat, 15 Apr 2006 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>See Randomness</title>
+      <link>https://paulgraham.com/randomness.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/See%20Randomness.mp3" length="1072557" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/See%20Randomness.mp3</guid>
+      <pubDate>Sat, 15 Apr 2006 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Why YC</title>
+      <link>https://paulgraham.com/whyyc.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Why%20YC.mp3" length="688941" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Why%20YC.mp3</guid>
+      <pubDate>Wed, 15 Mar 2006 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Are Software Patents Evil?</title>
+      <link>https://paulgraham.com/softwarepatents.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Are%20Software%20Patents%20Evil_.mp3" length="8612973" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Are%20Software%20Patents%20Evil_.mp3</guid>
+      <pubDate>Wed, 15 Mar 2006 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>6,631,372</title>
+      <link>https://paulgraham.com/6631327.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/6%2C631%2C372.mp3" length="1273149" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/6%2C631%2C372.mp3</guid>
+      <pubDate>Wed, 15 Mar 2006 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How to Do What You Love</title>
+      <link>https://paulgraham.com/love.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Do%20What%20You%20Love.mp3" length="8183997" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Do%20What%20You%20Love.mp3</guid>
+      <pubDate>Sun, 15 Jan 2006 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Good and Bad Procrastination</title>
+      <link>https://paulgraham.com/procrastination.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Good%20and%20Bad%20Procrastination.mp3" length="3281373" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Good%20and%20Bad%20Procrastination.mp3</guid>
+      <pubDate>Thu, 15 Dec 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Web 2.0</title>
+      <link>https://paulgraham.com/web20.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Web%202.0.mp3" length="6401853" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Web%202.0.mp3</guid>
+      <pubDate>Tue, 15 Nov 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Venture Capital Squeeze</title>
+      <link>https://paulgraham.com/vcsqueeze.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Venture%20Capital%20Squeeze.mp3" length="2945133" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Venture%20Capital%20Squeeze.mp3</guid>
+      <pubDate>Tue, 15 Nov 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How to Fund a Startup</title>
+      <link>https://paulgraham.com/startupfunding.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Fund%20a%20Startup.mp3" length="16294941" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Fund%20a%20Startup.mp3</guid>
+      <pubDate>Tue, 15 Nov 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>What I Did this Summer</title>
+      <link>https://paulgraham.com/sfp.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/What%20I%20Did%20this%20Summer.mp3" length="4730733" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/What%20I%20Did%20this%20Summer.mp3</guid>
+      <pubDate>Sat, 15 Oct 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Ideas for Startups</title>
+      <link>https://paulgraham.com/ideas.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Ideas%20for%20Startups.mp3" length="7262397" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Ideas%20for%20Startups.mp3</guid>
+      <pubDate>Sat, 15 Oct 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>What Business Can Learn from Open Source</title>
+      <link>https://paulgraham.com/opensource.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/What%20Business%20Can%20Learn%20from%20Open%20Source.mp3" length="7953309" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/What%20Business%20Can%20Learn%20from%20Open%20Source.mp3</guid>
+      <pubDate>Mon, 15 Aug 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Inequality and Risk</title>
+      <link>https://paulgraham.com/inequality.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Inequality%20and%20Risk.mp3" length="5368221" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Inequality%20and%20Risk.mp3</guid>
+      <pubDate>Mon, 15 Aug 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>After the Ladder</title>
+      <link>https://paulgraham.com/ladder.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/After%20the%20Ladder.mp3" length="1125981" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/After%20the%20Ladder.mp3</guid>
+      <pubDate>Mon, 15 Aug 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Hiring is Obsolete</title>
+      <link>https://paulgraham.com/hiring.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Hiring%20is%20Obsolete.mp3" length="8620029" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Hiring%20is%20Obsolete.mp3</guid>
+      <pubDate>Sun, 15 May 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Why Smart People Have Bad Ideas</title>
+      <link>https://paulgraham.com/bronze.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Why%20Smart%20People%20Have%20Bad%20Ideas.mp3" length="5757885" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Why%20Smart%20People%20Have%20Bad%20Ideas.mp3</guid>
+      <pubDate>Fri, 15 Apr 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Submarine</title>
+      <link>https://paulgraham.com/submarine.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Submarine.mp3" length="4312413" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Submarine.mp3</guid>
+      <pubDate>Fri, 15 Apr 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Writing,  Briefly</title>
+      <link>https://paulgraham.com/writing44.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Writing%2C%20Briefly.mp3" length="941373" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Writing%2C%20Briefly.mp3</guid>
+      <pubDate>Tue, 15 Mar 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Undergraduation</title>
+      <link>https://paulgraham.com/college.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Undergraduation.mp3" length="6659037" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Undergraduation.mp3</guid>
+      <pubDate>Tue, 15 Mar 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Return of the Mac</title>
+      <link>https://paulgraham.com/mac.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Return%20of%20the%20Mac.mp3" length="1911789" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Return%20of%20the%20Mac.mp3</guid>
+      <pubDate>Tue, 15 Mar 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How to Start a Startup</title>
+      <link>https://paulgraham.com/start.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Start%20a%20Startup.mp3" length="17149437" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Start%20a%20Startup.mp3</guid>
+      <pubDate>Tue, 15 Mar 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>A Unified Theory of VC Suckage</title>
+      <link>https://paulgraham.com/venturecapital.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/A%20Unified%20Theory%20of%20VC%20Suckage.mp3" length="2754477" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/A%20Unified%20Theory%20of%20VC%20Suckage.mp3</guid>
+      <pubDate>Tue, 15 Mar 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>What You'll Wish You'd Known</title>
+      <link>https://paulgraham.com/hs.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/What%20You_ll%20Wish%20You_d%20Known.mp3" length="9029421" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/What%20You_ll%20Wish%20You_d%20Known.mp3</guid>
+      <pubDate>Sat, 15 Jan 2005 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Made in USA</title>
+      <link>https://paulgraham.com/usa.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Made%20in%20USA.mp3" length="3555693" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Made%20in%20USA.mp3</guid>
+      <pubDate>Mon, 15 Nov 2004 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>It's Charisma, Stupid</title>
+      <link>https://paulgraham.com/charisma.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/It_s%20Charisma%2C%20Stupid.mp3" length="2975661" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/It_s%20Charisma%2C%20Stupid.mp3</guid>
+      <pubDate>Mon, 15 Nov 2004 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Bradley's Ghost</title>
+      <link>https://paulgraham.com/polls.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Bradley_s%20Ghost.mp3" length="1208493" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Bradley_s%20Ghost.mp3</guid>
+      <pubDate>Mon, 15 Nov 2004 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>A Version 1.0</title>
+      <link>https://paulgraham.com/laundry.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/A%20Version%201.0.mp3" length="7684461" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/A%20Version%201.0.mp3</guid>
+      <pubDate>Fri, 15 Oct 2004 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>What the Bubble Got Right</title>
+      <link>https://paulgraham.com/bubble.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/What%20the%20Bubble%20Got%20Right.mp3" length="7064397" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/What%20the%20Bubble%20Got%20Right.mp3</guid>
+      <pubDate>Wed, 15 Sep 2004 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Age of the Essay</title>
+      <link>https://paulgraham.com/essay.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Age%20of%20the%20Essay.mp3" length="8587485" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Age%20of%20the%20Essay.mp3</guid>
+      <pubDate>Wed, 15 Sep 2004 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Python Paradox</title>
+      <link>https://paulgraham.com/pypar.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Python%20Paradox.mp3" length="946557" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Python%20Paradox.mp3</guid>
+      <pubDate>Sun, 15 Aug 2004 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Great Hackers</title>
+      <link>https://paulgraham.com/gh.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Great%20Hackers.mp3" length="9502893" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Great%20Hackers.mp3</guid>
+      <pubDate>Thu, 15 Jul 2004 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Mind the Gap</title>
+      <link>https://paulgraham.com/gap.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Mind%20the%20Gap.mp3" length="10980765" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Mind%20the%20Gap.mp3</guid>
+      <pubDate>Sat, 15 May 2004 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>How to Make Wealth</title>
+      <link>https://paulgraham.com/wealth.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Make%20Wealth.mp3" length="16119405" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/How%20to%20Make%20Wealth.mp3</guid>
+      <pubDate>Sat, 15 May 2004 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Word "Hacker"</title>
+      <link>https://paulgraham.com/gba.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Word%20Hacker.mp3" length="3795021" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Word%20Hacker.mp3</guid>
+      <pubDate>Thu, 15 Apr 2004 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>What You Can't Say</title>
+      <link>https://paulgraham.com/say.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/What%20You%20Can_t%20Say.mp3" length="10092141" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/What%20You%20Can_t%20Say.mp3</guid>
+      <pubDate>Thu, 15 Jan 2004 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Filters that Fight Back</title>
+      <link>https://paulgraham.com/ffb.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Filters%20that%20Fight%20Back.mp3" length="1640781" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Filters%20that%20Fight%20Back.mp3</guid>
+      <pubDate>Fri, 15 Aug 2003 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>If Lisp is So Great</title>
+      <link>https://paulgraham.com/iflisp.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/If%20Lisp%20is%20So%20Great.mp3" length="878013" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/If%20Lisp%20is%20So%20Great.mp3</guid>
+      <pubDate>Thu, 15 May 2003 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Hackers and Painters</title>
+      <link>https://paulgraham.com/hp.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Hackers%20and%20Painters.mp3" length="10102509" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Hackers%20and%20Painters.mp3</guid>
+      <pubDate>Thu, 15 May 2003 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Hundred-Year Language</title>
+      <link>https://paulgraham.com/hundred.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Hundred-Year%20Language.mp3" length="8868141" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Hundred-Year%20Language.mp3</guid>
+      <pubDate>Tue, 15 Apr 2003 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Why Nerds are Unpopular</title>
+      <link>https://paulgraham.com/nerds.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Why%20Nerds%20are%20Unpopular.mp3" length="10375965" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Why%20Nerds%20are%20Unpopular.mp3</guid>
+      <pubDate>Sat, 15 Feb 2003 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Design and Research</title>
+      <link>https://paulgraham.com/desres.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Design%20and%20Research.mp3" length="4723533" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Design%20and%20Research.mp3</guid>
+      <pubDate>Wed, 15 Jan 2003 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Better Bayesian Filtering</title>
+      <link>https://paulgraham.com/better.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Better%20Bayesian%20Filtering.mp3" length="8708157" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Better%20Bayesian%20Filtering.mp3</guid>
+      <pubDate>Wed, 15 Jan 2003 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>A Plan for Spam</title>
+      <link>https://paulgraham.com/spam.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/A%20Plan%20for%20Spam.mp3" length="10880685" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/A%20Plan%20for%20Spam.mp3</guid>
+      <pubDate>Thu, 15 Aug 2002 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Succinctness is Power</title>
+      <link>https://paulgraham.com/power.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Succinctness%20is%20Power.mp3" length="5560173" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Succinctness%20is%20Power.mp3</guid>
+      <pubDate>Wed, 15 May 2002 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Revenge of the Nerds</title>
+      <link>https://paulgraham.com/icad.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Revenge%20of%20the%20Nerds.mp3" length="11189277" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Revenge%20of%20the%20Nerds.mp3</guid>
+      <pubDate>Wed, 15 May 2002 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>What Languages Fix</title>
+      <link>https://paulgraham.com/fix.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/What%20Languages%20Fix.mp3" length="591885" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/What%20Languages%20Fix.mp3</guid>
+      <pubDate>Fri, 15 Feb 2002 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Taste for Makers</title>
+      <link>https://paulgraham.com/taste.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Taste%20for%20Makers.mp3" length="8101485" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Taste%20for%20Makers.mp3</guid>
+      <pubDate>Fri, 15 Feb 2002 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Why Arc Isn't Especially Object-Oriented</title>
+      <link>https://paulgraham.com/noop.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Why%20Arc%20Isn_t%20Especially%20Object-Oriented.mp3" length="981405" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Why%20Arc%20Isn_t%20Especially%20Object-Oriented.mp3</guid>
+      <pubDate>Sat, 15 Dec 2001 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>What Made Lisp Different</title>
+      <link>https://paulgraham.com/diff.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/What%20Made%20Lisp%20Different.mp3" length="1548045" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/What%20Made%20Lisp%20Different.mp3</guid>
+      <pubDate>Sat, 15 Dec 2001 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Other Road Ahead</title>
+      <link>https://paulgraham.com/road.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Other%20Road%20Ahead.mp3" length="22061565" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Other%20Road%20Ahead.mp3</guid>
+      <pubDate>Sat, 15 Sep 2001 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>The Roots of Lisp</title>
+      <link>https://paulgraham.com/rootsoflisp.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/The%20Roots%20of%20Lisp.mp3" length="726957" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/The%20Roots%20of%20Lisp.mp3</guid>
+      <pubDate>Tue, 15 May 2001 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Five Questions about Language Design</title>
+      <link>https://paulgraham.com/langdes.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Five%20Questions%20about%20Language%20Design.mp3" length="5442093" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Five%20Questions%20about%20Language%20Design.mp3</guid>
+      <pubDate>Tue, 15 May 2001 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Being Popular</title>
+      <link>https://paulgraham.com/popular.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Being%20Popular.mp3" length="14045373" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Being%20Popular.mp3</guid>
+      <pubDate>Tue, 15 May 2001 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Java's Cover</title>
+      <link>https://paulgraham.com/javacover.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Java_s%20Cover.mp3" length="2681037" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Java_s%20Cover.mp3</guid>
+      <pubDate>Sun, 15 Apr 2001 00:00:00 +0000</pubDate>
+    </item>
+
+    <item>
+      <title>Beating the Averages</title>
+      <link>https://paulgraham.com/avg.html</link>
+      <enclosure url="https://rustyarmor.github.io/paulgraham/mp3/Beating%20the%20Averages.mp3" length="8306973" type="audio/mpeg" />
+      <guid isPermaLink="true">https://rustyarmor.github.io/paulgraham/mp3/Beating%20the%20Averages.mp3</guid>
+      <pubDate>Sun, 15 Apr 2001 00:00:00 +0000</pubDate>
+    </item>
+
+  </channel>
+</rss>
